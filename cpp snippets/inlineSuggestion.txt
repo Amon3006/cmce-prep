@@ -1,0 +1,10 @@
+inline keyword is just a suggestion to the compiler which suggest that 
+you shoud define this function wihtin the execution block at compileation
+
+
+cannot be inlined
+1.recursive functions 
+2. if its implemented using loops
+
+
+if function is inline cannot divide the class in multiple files
