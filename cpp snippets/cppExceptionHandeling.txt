@@ -1,0 +1,13 @@
+what is exceptions specification list?
+
+what is std::unexpected function?
+
+what is std::terminate function?
+
+waht is exception chainnig?
+
+waht is stack unwinding?
+
+
+
+//you can retrow the exception if it's not resolved within a function
